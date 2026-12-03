@@ -1,6 +1,6 @@
 {
-  "generated_utc": "2026-12-02T07:09:09+00:00",
-  "count": 314,
+  "generated_utc": "2026-12-03T11:54:57+00:00",
+  "count": 315,
   "bills": [
     {
       "bill_number": "AB831",
@@ -2554,17 +2554,17 @@
       "subject_terms": []
     },
     {
-      "state": "DC",
       "bill_number": "B26-0656",
-      "title": "Internet Gaming and Consumer Protection Act of 2026",
       "description": "As introduced, Bill 26-656 would authorizing and regulate internet gaming in the District of Columbia. It would establish a comprehensive licensing, consumer protection, responsible gaming, taxation, reporting, and enforcement framework administered by the Office of Lottery and Gaming. It would require Certified Business Enterprise participation plans for internet gaming operators and establish a Community Reinvestment Fund. \n\nRACIAL EQUITY ANALYSIS - The bill includes several provisions with negative racial equity impacts. Please see the Racial Equity Impact Assessment (REIA) for more information.\n\nFISCAL NOTE - This bill is passed Subject to Appropriations. Please see the Fiscal Impact Statement for more information.",
-      "status": 1,
-      "status_date": "2026-04-09",
       "last_action": "Amendment (Henderson)",
       "last_action_date": "2026-12-01",
-      "url": "https://legiscan.com/DC/bill/B26-0656/2025",
-      "state_link": "https://lims.dccouncil.gov/Legislation/B26-0656",
       "session": "26th Council",
+      "state": "DC",
+      "state_link": "https://lims.dccouncil.gov/Legislation/B26-0656",
+      "status": 1,
+      "status_date": "2026-04-09",
+      "title": "Internet Gaming and Consumer Protection Act of 2026",
+      "url": "https://legiscan.com/DC/bill/B26-0656/2025",
       "bill_id": "2142289",
       "change_hash": "cef022ec5cda377bf55b0eae8eb9e0f5",
       "relevance": 96,
@@ -3201,7 +3201,7 @@
       "url": "https://legiscan.com/IL/bill/HB2992/2025",
       "bill_id": "1959018",
       "change_hash": "3baf0c33e2aee6e87215c5d89305d873",
-      "relevance": 45,
+      "relevance": 44,
       "matched": [
         "\"amusement device\""
       ],
@@ -3452,13 +3452,13 @@
       "description": "Reinserts the provisions of Senate Amendment No. 1 with the following changes. Creates the Digital Purchase Transparency Act. Reinserts the provisions of Senate Amendment No. 1 as the provisions of the Act. Provides that a violation of any of the provisions of the Act is an unlawful practice under the Consumer Fraud and Deceptive Business Practices Act. Amends the Consumer Fraud and Deceptive Business Practices Act to make a conforming change.",
       "status": 2,
       "status_date": "2026-05-07",
-      "last_action": "Held on Calendar Order of Second Reading - Short Debate",
-      "last_action_date": "2026-12-01",
+      "last_action": "House Floor Amendment No. 1 Referred to Rules Committee",
+      "last_action_date": "2026-12-02",
       "url": "https://legiscan.com/IL/bill/SB2822/2025",
       "state_link": "https://www.ilga.gov/Legislation/BillStatus?DocNum=2822&GAID=18&DocTypeID=SB&LegId=165018&SessionID=114",
       "session": "104th General Assembly",
       "bill_id": "2073342",
-      "change_hash": "3434f1ecfa92cc109e70ffe991c5def0",
+      "change_hash": "8fcea683dc0991e33d2ec3adcf9917ff",
       "relevance": 92,
       "matched": [
         "\"electronic gaming device\""
@@ -4265,7 +4265,7 @@
       "url": "https://legiscan.com/MN/bill/HF4188/2025",
       "bill_id": "2133160",
       "change_hash": "6d3ff346b2f0fc04d15f57573a478815",
-      "relevance": 69,
+      "relevance": 68,
       "matched": [
         "\"skill game\""
       ],
@@ -4876,7 +4876,7 @@
       "url": "https://legiscan.com/NE/bill/LB1038/2025",
       "bill_id": "2077674",
       "change_hash": "09ff7789174c8d6d3954e80bed680e1c",
-      "relevance": 79,
+      "relevance": 78,
       "matched": [
         "\"amusement device\""
       ],
@@ -5549,7 +5549,28 @@
       "url": "https://legiscan.com/OH/bill/HB116/2025",
       "bill_id": "1981394",
       "change_hash": "7915853501b0d481cdc936ad6151bd8c",
-      "relevance": 69,
+      "relevance": 68,
+      "matched": [
+        "\"sweepstakes\""
+      ],
+      "tier": "secondary",
+      "subject_terms": []
+    },
+    {
+      "state": "OH",
+      "bill_number": "HB180",
+      "title": "Bar adverse employment action against precinct election officials",
+      "description": "To amend sections 718.01, 3501.11, 3501.22, 3501.28, and 5747.01; to enact section 3501.281; and to repeal section 3501.36 of the Revised Code to modify the law governing the employment of precinct election officials.",
+      "status": 2,
+      "status_date": "2026-12-02",
+      "last_action": "Passed",
+      "last_action_date": "2026-12-02",
+      "url": "https://legiscan.com/OH/bill/HB180/2025",
+      "state_link": "https://www.legislature.ohio.gov/legislation/136/hb180",
+      "session": "136th General Assembly",
+      "bill_id": "2010890",
+      "change_hash": "0b4c734fb43599588f1e77895722aa8e",
+      "relevance": 66,
       "matched": [
         "\"sweepstakes\""
       ],
