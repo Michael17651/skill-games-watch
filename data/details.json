@@ -4093,5 +4093,18 @@
     "status_date": "2026-11-13",
     "title": "SPORTS WAGERING-FANTASY MKT",
     "url": "https://legiscan.com/IL/bill/SB4231/2025"
+  },
+  "2166298": {
+    "bill_number": "SB0020",
+    "description": "Sales Tax Amendments",
+    "last_action": "LFA/ bill sent to agencies for fiscal input for SB0020 in Legislative Fiscal Agency",
+    "last_action_date": "2026-12-04",
+    "session": "2027 General Session",
+    "state": "UT",
+    "state_link": "https://le.utah.gov/~2027/bills/static/SB0020.html",
+    "status": 0,
+    "status_date": null,
+    "title": "Sales Tax Amendments",
+    "url": "https://legiscan.com/UT/bill/SB0020/2027"
   }
 }
