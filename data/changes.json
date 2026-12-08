@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-07T23:09:46+00:00",
+  "generated_utc": "2026-12-08T21:30:36+00:00",
   "first_run": false,
   "keywords": [
     "\"skill game\"",
@@ -17,31 +17,31 @@
   "min_relevance": 40,
   "detail_cap_hit": false,
   "totals": {
-    "matching": 316,
+    "matching": 317,
     "primary": 87,
-    "secondary": 229,
+    "secondary": 230,
     "new": 1,
     "new_primary": 0,
-    "changed": 0,
+    "changed": 1,
     "changed_primary": 0,
     "no_longer_matching": 0
   },
   "new": [
     {
-      "state": "UT",
-      "bill_number": "SB0020",
-      "title": "Sales Tax Amendments",
-      "description": "Sales Tax Amendments",
+      "state": "MO",
+      "bill_number": "SB146",
+      "title": "Creates provisions relating to chatbots",
+      "description": "Creates provisions relating to chatbots",
       "status": 0,
       "status_date": null,
-      "last_action": "LFA/ bill sent to agencies for fiscal input for SB0020 in Legislative Fiscal Agency",
-      "last_action_date": "2026-12-04",
-      "url": "https://legiscan.com/UT/bill/SB0020/2027",
-      "state_link": "https://le.utah.gov/~2027/bills/static/SB0020.html",
-      "session": "2027 General Session",
-      "bill_id": "2166298",
-      "change_hash": "11c275c154552a964ac76ae59303fbf4",
-      "relevance": 96,
+      "last_action": "Prefiled",
+      "last_action_date": "2026-12-01",
+      "url": "https://legiscan.com/MO/bill/SB146/2027",
+      "state_link": "https://www.senate.mo.gov/BillTracking/Bills/Billinformation?year=2027&billid=584",
+      "session": "2027 Regular Session",
+      "bill_id": "2165535",
+      "change_hash": "cb7e61db5c0cc60f9a747b300977881b",
+      "relevance": 89,
       "matched": [
         "\"amusement device\""
       ],
@@ -49,7 +49,29 @@
       "subject_terms": []
     }
   ],
-  "changed": [],
+  "changed": [
+    {
+      "state": "OH",
+      "bill_number": "HB180",
+      "title": "Bar adverse employment action against precinct election officials",
+      "description": "To amend sections 718.01, 3501.11, 3501.22, 3501.28, and 5747.01; to enact section 3501.281; and to repeal section 3501.36 of the Revised Code to modify the law governing the employment of precinct election officials.",
+      "status": 2,
+      "status_date": "2026-12-02",
+      "last_action": "Introduced",
+      "last_action_date": "2026-12-07",
+      "url": "https://legiscan.com/OH/bill/HB180/2025",
+      "state_link": "https://www.legislature.ohio.gov/legislation/136/hb180",
+      "session": "136th General Assembly",
+      "bill_id": "2010890",
+      "change_hash": "007e2ff83ee001f8e40cf28640596d80",
+      "relevance": 66,
+      "matched": [
+        "\"sweepstakes\""
+      ],
+      "tier": "secondary",
+      "subject_terms": []
+    }
+  ],
   "no_longer_matching": [],
   "errors": [],
   "attribution": "LegiScan API by LegiScan LLC, licensed under CC BY 4.0"

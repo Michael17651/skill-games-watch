@@ -1029,8 +1029,8 @@
   "2010890": {
     "bill_number": "HB180",
     "description": "To amend sections 718.01, 3501.11, 3501.22, 3501.28, and 5747.01; to enact section 3501.281; and to repeal section 3501.36 of the Revised Code to modify the law governing the employment of precinct election officials.",
-    "last_action": "Passed",
-    "last_action_date": "2026-12-02",
+    "last_action": "Introduced",
+    "last_action_date": "2026-12-07",
     "session": "136th General Assembly",
     "state": "OH",
     "state_link": "https://www.legislature.ohio.gov/legislation/136/hb180",
@@ -4093,6 +4093,19 @@
     "status_date": "2026-11-13",
     "title": "SPORTS WAGERING-FANTASY MKT",
     "url": "https://legiscan.com/IL/bill/SB4231/2025"
+  },
+  "2165535": {
+    "bill_number": "SB146",
+    "description": "Creates provisions relating to chatbots",
+    "last_action": "Prefiled",
+    "last_action_date": "2026-12-01",
+    "session": "2027 Regular Session",
+    "state": "MO",
+    "state_link": "https://www.senate.mo.gov/BillTracking/Bills/Billinformation?year=2027&billid=584",
+    "status": 0,
+    "status_date": null,
+    "title": "Creates provisions relating to chatbots",
+    "url": "https://legiscan.com/MO/bill/SB146/2027"
   },
   "2166298": {
     "bill_number": "SB0020",

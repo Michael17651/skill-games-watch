@@ -1,6 +1,6 @@
 {
-  "generated_utc": "2026-12-07T23:09:46+00:00",
-  "count": 316,
+  "generated_utc": "2026-12-08T21:30:36+00:00",
+  "count": 317,
   "bills": [
     {
       "bill_number": "AB831",
@@ -4265,7 +4265,7 @@
       "url": "https://legiscan.com/MN/bill/HF4188/2025",
       "bill_id": "2133160",
       "change_hash": "6d3ff346b2f0fc04d15f57573a478815",
-      "relevance": 68,
+      "relevance": 69,
       "matched": [
         "\"skill game\""
       ],
@@ -4435,6 +4435,27 @@
       "bill_id": "2079278",
       "change_hash": "2d23cfa24f8db92a8d74c6eb695ec1d0",
       "relevance": 94,
+      "matched": [
+        "\"amusement device\""
+      ],
+      "tier": "secondary",
+      "subject_terms": []
+    },
+    {
+      "state": "MO",
+      "bill_number": "SB146",
+      "title": "Creates provisions relating to chatbots",
+      "description": "Creates provisions relating to chatbots",
+      "status": 0,
+      "status_date": null,
+      "last_action": "Prefiled",
+      "last_action_date": "2026-12-01",
+      "url": "https://legiscan.com/MO/bill/SB146/2027",
+      "state_link": "https://www.senate.mo.gov/BillTracking/Bills/Billinformation?year=2027&billid=584",
+      "session": "2027 Regular Session",
+      "bill_id": "2165535",
+      "change_hash": "cb7e61db5c0cc60f9a747b300977881b",
+      "relevance": 89,
       "matched": [
         "\"amusement device\""
       ],
@@ -5549,7 +5570,7 @@
       "url": "https://legiscan.com/OH/bill/HB116/2025",
       "bill_id": "1981394",
       "change_hash": "7915853501b0d481cdc936ad6151bd8c",
-      "relevance": 68,
+      "relevance": 69,
       "matched": [
         "\"sweepstakes\""
       ],
@@ -5557,19 +5578,19 @@
       "subject_terms": []
     },
     {
-      "bill_number": "HB180",
-      "description": "To amend sections 718.01, 3501.11, 3501.22, 3501.28, and 5747.01; to enact section 3501.281; and to repeal section 3501.36 of the Revised Code to modify the law governing the employment of precinct election officials.",
-      "last_action": "Passed",
-      "last_action_date": "2026-12-02",
-      "session": "136th General Assembly",
       "state": "OH",
-      "state_link": "https://www.legislature.ohio.gov/legislation/136/hb180",
+      "bill_number": "HB180",
+      "title": "Bar adverse employment action against precinct election officials",
+      "description": "To amend sections 718.01, 3501.11, 3501.22, 3501.28, and 5747.01; to enact section 3501.281; and to repeal section 3501.36 of the Revised Code to modify the law governing the employment of precinct election officials.",
       "status": 2,
       "status_date": "2026-12-02",
-      "title": "Bar adverse employment action against precinct election officials",
+      "last_action": "Introduced",
+      "last_action_date": "2026-12-07",
       "url": "https://legiscan.com/OH/bill/HB180/2025",
+      "state_link": "https://www.legislature.ohio.gov/legislation/136/hb180",
+      "session": "136th General Assembly",
       "bill_id": "2010890",
-      "change_hash": "0b4c734fb43599588f1e77895722aa8e",
+      "change_hash": "007e2ff83ee001f8e40cf28640596d80",
       "relevance": 66,
       "matched": [
         "\"sweepstakes\""
@@ -6448,17 +6469,17 @@
       "subject_terms": []
     },
     {
-      "state": "UT",
       "bill_number": "SB0020",
-      "title": "Sales Tax Amendments",
       "description": "Sales Tax Amendments",
-      "status": 0,
-      "status_date": null,
       "last_action": "LFA/ bill sent to agencies for fiscal input for SB0020 in Legislative Fiscal Agency",
       "last_action_date": "2026-12-04",
-      "url": "https://legiscan.com/UT/bill/SB0020/2027",
-      "state_link": "https://le.utah.gov/~2027/bills/static/SB0020.html",
       "session": "2027 General Session",
+      "state": "UT",
+      "state_link": "https://le.utah.gov/~2027/bills/static/SB0020.html",
+      "status": 0,
+      "status_date": null,
+      "title": "Sales Tax Amendments",
+      "url": "https://legiscan.com/UT/bill/SB0020/2027",
       "bill_id": "2166298",
       "change_hash": "11c275c154552a964ac76ae59303fbf4",
       "relevance": 96,
