@@ -13,6 +13,242 @@
   ],
   "entries": [
     {
+      "date": "2026-12-09",
+      "run": "priority",
+      "headline": "Another quiet day across all 43 states and at the federal level. The legislative feed's fresh scan, generated yesterday afternoon, carried one new record and one changed record, both incidental secondary matches with nothing to do with skill games or sweepstakes gaming, so neither is reported as a development. Direct checks of the standing watch items found no movement: Pennsylvania State Police posted no release related to skill games or sweepstakes after December 3, and no confirmed General Assembly convening date was found beyond what this page already reports. Oklahoma's felony ban, Iowa's cease and desist authority, Wyoming's draft felony sweepstakes bill, Kentucky's upheld ban, Missouri's Torch Electronics settlement, the Arkansas suit against VGW and Florida's ad platform deadline all held steady. A direct check of the North Carolina Supreme Court's own docket found no opinion yet in No Limit Games v. Sheriff of Robeson County, now thirteen weeks past the September 9 argument. Searches across all 24 priority states and all 19 lower activity states found nothing dated within the last seven days.",
+      "items": [
+        {
+          "state": "US",
+          "kind": "legislation",
+          "flag": "info",
+          "text": "The legislative feed produced a fresh scan generated at 21:30 UTC on December 8, 2026, raising totals to 317 matching bills, 87 primary and 230 secondary, with one new record and one changed record, neither a primary match. The new record is Missouri Senate Bill 146, Creates provisions relating to chatbots, prefiled December 1, which matched only on the incidental phrase amusement device and has no connection to skill games or sweepstakes gaming. The changed record is Ohio House Bill 180, barring adverse employment action against precinct election officials, which matched only on the incidental phrase sweepstakes. Neither is reported as a substantive development.",
+          "sources": [
+            {
+              "title": "LegiScan",
+              "url": "https://legiscan.com/legiscan"
+            }
+          ]
+        },
+        {
+          "state": "PA",
+          "kind": "enforcement",
+          "flag": "watch",
+          "text": "A direct check of the State Police newsroom found no release posted after December 4, and none of the releases since then concern skill games or sweepstakes enforcement. No new seizure, prosecution or forfeiture beyond what this page already reports was found.",
+          "sources": [
+            {
+              "title": "Pennsylvania State Police, newsroom",
+              "url": "https://www.pa.gov/agencies/psp/newsroom.html"
+            }
+          ]
+        },
+        {
+          "state": "PA",
+          "kind": "legislation",
+          "flag": "watch",
+          "text": "No committee action, new bill or confirmed General Assembly convening date was found beyond Representative Russ Diamond's December 3 statement that he plans to reintroduce skill games legislation with a dual currency sweepstakes ban folded in, already reported on this page.",
+          "sources": []
+        },
+        {
+          "state": "OK",
+          "bill": "SB 1589",
+          "kind": "industry",
+          "flag": "watch",
+          "text": "Oklahoma's felony ban on Sweeps Coin play continued through its thirty ninth day in effect. No new enforcement guidance from Attorney General Gentner Drummond's office and no legal challenge to SB 1589 were found.",
+          "sources": []
+        },
+        {
+          "state": "IA",
+          "bill": "SF 2289",
+          "kind": "regulator",
+          "flag": "watch",
+          "text": "No cease and desist order against a dual currency sweepstakes operator was found since the Racing and Gaming Commission's authority took effect July 1. Nothing new found this week.",
+          "sources": [
+            {
+              "title": "Iowa Racing and Gaming Commission",
+              "url": "https://irgc.iowa.gov/"
+            }
+          ]
+        },
+        {
+          "state": "WY",
+          "bill": "27LSO-0098",
+          "kind": "legislation",
+          "flag": "watch",
+          "text": "No further movement was found beyond the Management Council's November 23 vote to sponsor the draft felony sweepstakes casino bill for the 2027 session.",
+          "sources": []
+        },
+        {
+          "state": "US",
+          "kind": "court",
+          "flag": "watch",
+          "text": "A direct check of the North Carolina Supreme Court's own docket confirmed No Limit Games v. Sheriff of Robeson County remains open with no opinion filed, now thirteen weeks after the September 9 argument. The most recent docket entry remains the September 1, 2026 filing by counsel for the plaintiff-appellant.",
+          "sources": [
+            {
+              "title": "NC Supreme Court docket, No Limit Games v. Sheriff of Robeson County",
+              "url": "https://appellate.nccourts.org/dockets.php?court=1&docket=1-2025-0047-001&pdf=1&a=0&dev=1"
+            }
+          ]
+        },
+        {
+          "state": "FL",
+          "kind": "enforcement",
+          "flag": "watch",
+          "text": "No platform has publicly confirmed compliance with Attorney General James Uthmeier's October 23 deadline for Google, Meta, Reddit, Snap and TikTok to stop running sweepstakes casino ads, and no follow up action from the attorney general's office has been found.",
+          "sources": [
+            {
+              "title": "Casino.org, Florida demands ad platforms stop sweepstakes casino ads",
+              "url": "https://casino.org/news/florida-demands-google-meta-tiktok-stop-sweepstakes-casino-ads"
+            }
+          ]
+        },
+        {
+          "state": "MO",
+          "kind": "enforcement",
+          "flag": "info",
+          "text": "No implementation news was found on the 13.5 million dollar settlement Attorney General Catherine Hanaway's office reached with Torch Electronics in November.",
+          "sources": []
+        },
+        {
+          "state": "AR",
+          "kind": "enforcement",
+          "flag": "watch",
+          "text": "No new filing was found in Attorney General Tim Griffin's gambling suit against VGW Holdings over its Chumba Casino, LuckyLand Casino and Global Poker platforms.",
+          "sources": []
+        },
+        {
+          "state": "US",
+          "kind": "tribal",
+          "flag": "info",
+          "text": "A query of the Federal Register's own API for tribal-state gaming compact documents published since December 1 returned none; the most recent indexed Indian Affairs Bureau notice remains from earlier in 2026.",
+          "sources": [
+            {
+              "title": "Federal Register, Indian Affairs Bureau index",
+              "url": "https://www.federalregister.gov/index/2026/indian-affairs-bureau"
+            }
+          ]
+        },
+        {
+          "state": "US",
+          "kind": "industry",
+          "flag": "info",
+          "text": "Searches this week across all remaining priority states, Virginia, Georgia, South Carolina, Texas, Ohio, Maryland, Mississippi, New York, New Jersey, California, Connecticut, Montana, Louisiana, Michigan, Washington, Illinois, North Carolina, Nevada and Wisconsin, and all lower activity states, Alabama, Alaska, Arkansas, Colorado, Idaho, Indiana, Kansas, Kentucky, Maine, Nebraska, New Hampshire, New Mexico, North Dakota, Oregon, Rhode Island, South Dakota, Tennessee, Vermont and Wyoming, found nothing dated within the last seven days. Kentucky's House Bill 594 ban shows no revival or new challenge, and no enforcement or rulemaking news has appeared from Indiana, Maine or Tennessee since their sweepstakes bans took effect. General searches for Pace-O-Matic, Torch Electronics and Great Lakes Amusement by name returned nothing dated this week beyond the items above.",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "run": "priority",
+      "headline": "A quiet day across all 43 states. The legislative feed's fresh scan carried one new record, Utah Senate Bill 20, a general sales tax amendments bill that matched only on the incidental phrase amusement device, so it is not reported as a development. Direct checks of every standing watch item found no movement: the North Carolina Supreme Court's own docket, read this morning, still shows no opinion in No Limit Games v. Sheriff of Robeson County, now thirteen weeks past the September 9 argument with the same September 1 filing as the most recent entry. A Pennsylvania legislative report found only that the General Assembly's next session begins in January 2027, with no specific date set, and no confirmed state police compliance update, tax bill or seizure newer than what this page already reports. Oklahoma's felony ban, Iowa's cease and desist authority, Wyoming's draft felony sweepstakes bill, Kentucky's upheld ban, Indiana, Maine and Tennessee's enacted bans, Missouri's Torch Electronics settlement, the Arkansas suit against VGW, Florida's ad platform deadline and the Federal Register's tribal compact index all held steady with nothing new found. Searches across all 24 priority states and all 19 lower activity states found nothing else dated within the last seven days.",
+      "items": [
+        {
+          "state": "US",
+          "kind": "legislation",
+          "flag": "info",
+          "text": "The legislative feed produced a fresh scan generated at 23:09 UTC on December 7, 2026, raising totals to 316 matching bills, 87 primary and 229 secondary, with one new record and zero changed records. The new record is Utah Senate Bill 20, Sales Tax Amendments, a general tax bill that matched the feed's search terms only on the incidental phrase amusement device and has no connection to skill games or sweepstakes gaming, so it is not reported as a substantive development.",
+          "sources": [
+            {
+              "title": "LegiScan",
+              "url": "https://legiscan.com/legiscan"
+            }
+          ]
+        },
+        {
+          "state": "PA",
+          "kind": "legislation",
+          "flag": "watch",
+          "text": "No new committee action, bill or State Police compliance update was found beyond what this page already reports. A Pennsylvania legislative report confirms the General Assembly's next session begins in January 2027, with no specific convening date set as of this run, and no sign yet of which, if any, of the five lapsed tax proposals might be reintroduced.",
+          "sources": []
+        },
+        {
+          "state": "OK",
+          "bill": "SB 1589",
+          "kind": "industry",
+          "flag": "watch",
+          "text": "Oklahoma's felony ban on Sweeps Coin play continued through its thirty eighth day in effect. No new enforcement guidance from Attorney General Gentner Drummond's office and no legal challenge to SB 1589 were found.",
+          "sources": []
+        },
+        {
+          "state": "IA",
+          "bill": "SF 2289",
+          "kind": "regulator",
+          "flag": "watch",
+          "text": "No cease and desist order against a dual currency sweepstakes operator was found since the Racing and Gaming Commission's authority took effect July 1. Nothing new found this week.",
+          "sources": [
+            {
+              "title": "Iowa Racing and Gaming Commission",
+              "url": "https://irgc.iowa.gov/"
+            }
+          ]
+        },
+        {
+          "state": "WY",
+          "bill": "27LSO-0098",
+          "kind": "legislation",
+          "flag": "watch",
+          "text": "No further movement was found beyond the Management Council's November 23 vote to sponsor the draft felony sweepstakes casino bill for the 2027 session. No change was found to the regulated skill game model's caps, tax or certification requirements under W.S. 11-25-301.",
+          "sources": []
+        },
+        {
+          "state": "US",
+          "kind": "court",
+          "flag": "watch",
+          "text": "A direct check of the North Carolina Supreme Court's own docket on December 8 confirmed No Limit Games v. Sheriff of Robeson County remains open with no opinion filed, now thirteen weeks after the September 9 argument. The most recent docket entry remains the September 1, 2026 filing by counsel for the plaintiff-appellant.",
+          "sources": [
+            {
+              "title": "NC Supreme Court docket, No Limit Games v. Sheriff of Robeson County",
+              "url": "https://appellate.nccourts.org/dockets.php?court=1&docket=1-2025-0047-001&pdf=1&a=0&dev=1"
+            }
+          ]
+        },
+        {
+          "state": "FL",
+          "kind": "enforcement",
+          "flag": "watch",
+          "text": "No platform has publicly confirmed compliance with Attorney General James Uthmeier's October 23 deadline for Google, Meta, Reddit, Snap and TikTok to stop running sweepstakes casino ads, and no follow up action from the attorney general's office has been found.",
+          "sources": [
+            {
+              "title": "Casino.org, Florida demands ad platforms stop sweepstakes casino ads",
+              "url": "https://casino.org/news/florida-demands-google-meta-tiktok-stop-sweepstakes-casino-ads"
+            }
+          ]
+        },
+        {
+          "state": "MO",
+          "kind": "enforcement",
+          "flag": "info",
+          "text": "No implementation news was found on the 13.5 million dollar settlement Attorney General Catherine Hanaway's office reached with Torch Electronics in November.",
+          "sources": []
+        },
+        {
+          "state": "AR",
+          "kind": "enforcement",
+          "flag": "watch",
+          "text": "No new filing was found in Attorney General Tim Griffin's gambling suit against VGW Holdings over its Chumba Casino, LuckyLand Casino and Global Poker platforms.",
+          "sources": []
+        },
+        {
+          "state": "US",
+          "kind": "tribal",
+          "flag": "info",
+          "text": "A check of the Federal Register's Indian Affairs Bureau index found no tribal gaming compact notice dated after July 14, 2026. No new compact notice or amendment was confirmed.",
+          "sources": [
+            {
+              "title": "Federal Register, Indian Affairs Bureau index",
+              "url": "https://www.federalregister.gov/index/2026/indian-affairs-bureau"
+            }
+          ]
+        },
+        {
+          "state": "US",
+          "kind": "industry",
+          "flag": "info",
+          "text": "Searches this week across all remaining priority states, Virginia, Georgia, South Carolina, Texas, Ohio, Maryland, Mississippi, New York, New Jersey, California, Connecticut, Montana, Louisiana, Michigan, Washington, Illinois, North Carolina, Nevada and Wisconsin, and all lower activity states, Alabama, Alaska, Arkansas, Colorado, Idaho, Indiana, Kansas, Kentucky, Maine, Nebraska, New Hampshire, New Mexico, North Dakota, Oregon, Rhode Island, South Dakota, Tennessee, Vermont and Wyoming, found nothing dated within the last seven days. Kentucky's House Bill 594 ban shows no revival or new challenge, and no enforcement or rulemaking news has appeared from Indiana, Maine or Tennessee since their sweepstakes bans took effect. General searches for Pace-O-Matic, Torch Electronics and Great Lakes Amusement by name returned nothing dated this week beyond the items above.",
+          "sources": []
+        }
+      ]
+    },
+    {
       "date": "2026-12-07",
       "run": "priority",
       "headline": "Pennsylvania produced the week's substantive developments. State Police have begun treating dual currency sweepstakes machines as a category of illegal device distinct from skill games, seizing units and pushing the statewide compliance count to 13,835 establishments checked, and Representative Russ Diamond said he will reintroduce skill games legislation that now folds in a sweepstakes ban after his prior bill died with the session on November 30. New York's gaming regulators separately moved against a different dual currency format, calling digital card rip apps illegal gambling, and Virginia saw investigative reporting on how its skill games ban is being skirted through point of sale payment arrangements. The legislative feed produced no fresh scan since the one already reported on this page, the North Carolina Supreme Court has still not ruled in No Limit Games v. Sheriff of Robeson County more than twelve weeks after argument, and the remaining standing watch items and the balance of the priority and lower activity states held steady or turned up nothing dated within the last seven days.",
