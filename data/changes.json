@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-10T00:16:36+00:00",
+  "generated_utc": "2026-12-11T02:48:34+00:00",
   "first_run": false,
   "keywords": [
     "\"skill game\"",
@@ -17,17 +17,64 @@
   "min_relevance": 40,
   "detail_cap_hit": false,
   "totals": {
-    "matching": 317,
+    "matching": 318,
     "primary": 87,
-    "secondary": 230,
-    "new": 0,
+    "secondary": 231,
+    "new": 1,
     "new_primary": 0,
-    "changed": 0,
+    "changed": 1,
     "changed_primary": 0,
     "no_longer_matching": 0
   },
-  "new": [],
-  "changed": [],
+  "new": [
+    {
+      "state": "CA",
+      "bill_number": "AB67",
+      "title": "Digital games: ordinary use.",
+      "description": "An act to add Chapter 6.8 (commencing with Section 20660) to Division 8 of the Business and Professions Code, relating to business.",
+      "status": 1,
+      "status_date": "2026-12-09",
+      "last_action": "Introduced. To print.",
+      "last_action_date": "2026-12-09",
+      "url": "https://legiscan.com/CA/bill/AB67/2027",
+      "state_link": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202720280AB67",
+      "session": "2027-2028 Regular Session",
+      "bill_id": "2167023",
+      "change_hash": "007c16661906ed0f86c68ed741bd1c79",
+      "relevance": 94,
+      "matched": [
+        "\"electronic gaming device\""
+      ],
+      "tier": "secondary",
+      "subject_terms": []
+    }
+  ],
+  "changed": [
+    {
+      "state": "VA",
+      "bill_number": "HB271",
+      "title": "Gaming Commission; established, penalties, report.",
+      "description": "Virginia Gaming Commission established; penalties. Establishes the Virginia Gaming Commission as an independent agency of the Commonwealth, exclusive of the legislative, executive, or judicial branches of government, to oversee and regulate all forms of legal gambling in the Commonwealth except for the state lottery. The bill sets eligibility requirements for the appointment of a Commissioner and Virginia Gaming Commission Board members, provides powers and duties of such Commissioner and Board members, and provides for the transfer of current employees of relevant state agencies to the Commission. The bill contains numerous technical amendments.",
+      "status": 2,
+      "status_date": "2026-02-16",
+      "last_action": "Left in General Laws and Technology",
+      "last_action_date": "2026-11-17",
+      "url": "https://legiscan.com/VA/bill/HB271/2027",
+      "state_link": "https://lis.virginia.gov/bill-details/20271/HB271",
+      "session": "2027 Regular Session",
+      "bill_id": "2160841",
+      "change_hash": "0373cd2e884edc6a004fa6b8e1345be7",
+      "relevance": 97,
+      "matched": [
+        "\"amusement device\"",
+        "\"electronic gaming device\"",
+        "\"skill game\"",
+        "\"skill games\""
+      ],
+      "tier": "secondary",
+      "subject_terms": []
+    }
+  ],
   "no_longer_matching": [],
   "errors": [],
   "attribution": "LegiScan API by LegiScan LLC, licensed under CC BY 4.0"
