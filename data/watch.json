@@ -13,6 +13,141 @@
   ],
   "entries": [
     {
+      "date": "2026-12-14",
+      "run": "priority",
+      "headline": "Stake.us produced today's most notable industry move, a nationwide freeze on new US account registrations effective December 11 that followed its removal of Texas, California, Michigan and Georgia from its sweepstakes footprint on December 1, continuing the dual currency sector's retreat under legal pressure without a single new law or enforcement action forcing it. The legislative feed's fresh scan, generated December 12, added two new records and two changed records, with the only primary match a routine committee referral on Virginia's Senate Bill 579 reflecting its known carryover into the 2027 session as an industry study bill. Pennsylvania, Oklahoma, Iowa, Wyoming, Kentucky, Florida, Arkansas, Missouri's Torch Electronics compliance clock, the North Carolina Supreme Court case and the remaining priority and lower activity states held steady, with nothing else dated within the last seven days found.",
+      "items": [
+        {
+          "state": "US",
+          "kind": "legislation",
+          "flag": "info",
+          "text": "The legislative feed produced a fresh scan generated at 02:42 UTC on December 12, 2026, raising totals to 320 matching bills, 87 primary and 233 secondary, with two new records and two changed records. The new records are Utah Senate Bill 55 and Utah Senate Bill 62, tax administration bills matching only on incidental phrases and unrelated to skill games or sweepstakes gaming. The changed records are Virginia Senate Bill 579, a primary match covered as its own item below, and California Assembly Bill 67, a digital games bill matching only on the incidental phrase ordinary use, whose last action moved to a January 9 committee hearing with nothing on its face related to skill games or sweepstakes gaming.",
+          "sources": [
+            {
+              "title": "LegiScan",
+              "url": "https://legiscan.com/legiscan"
+            },
+            {
+              "title": "LegiScan, CA AB67",
+              "url": "https://legiscan.com/CA/bill/AB67/2027"
+            }
+          ]
+        },
+        {
+          "state": "VA",
+          "bill": "SB 579",
+          "kind": "legislation",
+          "flag": "watch",
+          "text": "Senate Bill 579, which as introduced would have classified operating or promoting an online sweepstakes game as illegal gambling with civil penalties of 10,000 to 100,000 dollars per violation, picked up a last action dated November 17 showing it left in the Senate Courts of Justice committee. The update reflects the bill's carryover into the 2027 session as the committee-approved substitute, already reported on this page, that replaced the ban with a Virginia Lottery Board work group to study the sweepstakes casino industry; no new floor or committee action beyond the referral was found.",
+          "sources": [
+            {
+              "title": "LegiScan, VA SB579",
+              "url": "https://legiscan.com/VA/bill/SB579/2027"
+            }
+          ]
+        },
+        {
+          "state": "PA",
+          "kind": "legislation",
+          "flag": "watch",
+          "text": "No new committee action, bill, or confirmed General Assembly convening date beyond what this page already reports was found; the chamber's next session begins in January 2027.",
+          "sources": []
+        },
+        {
+          "state": "PA",
+          "kind": "enforcement",
+          "flag": "watch",
+          "text": "No new State Police release, compliance figure, seizure or forfeiture beyond what this page already reports was found.",
+          "sources": []
+        },
+        {
+          "state": "OK",
+          "bill": "SB 1589",
+          "kind": "industry",
+          "flag": "watch",
+          "text": "Oklahoma's felony ban on Sweeps Coin play continued through its forty fourth day in effect. No new enforcement guidance from Attorney General Gentner Drummond's office and no legal challenge to SB 1589 were found.",
+          "sources": []
+        },
+        {
+          "state": "IA",
+          "bill": "SF 2289",
+          "kind": "regulator",
+          "flag": "watch",
+          "text": "No cease and desist order against a dual currency sweepstakes operator was found since the Racing and Gaming Commission's July 2026 authority took effect.",
+          "sources": []
+        },
+        {
+          "state": "WY",
+          "bill": "27LSO-0098",
+          "kind": "legislation",
+          "flag": "watch",
+          "text": "No further movement was found beyond the Management Council's November 23 vote to sponsor the draft felony sweepstakes casino bill for the 2027 session.",
+          "sources": []
+        },
+        {
+          "state": "US",
+          "kind": "court",
+          "flag": "watch",
+          "text": "A direct check of the North Carolina Supreme Court's own docket confirmed No Limit Games v. Sheriff of Robeson County remains open with no opinion filed, now more than thirteen weeks after the September 9 argument. The most recent docket entry remains the September 1, 2026 filing by counsel for the plaintiff-appellant.",
+          "sources": [
+            {
+              "title": "NC Supreme Court docket, No Limit Games v. Sheriff of Robeson County",
+              "url": "https://appellate.nccourts.org/dockets.php?court=1&docket=1-2025-0047-001&pdf=1&a=0&dev=1"
+            }
+          ]
+        },
+        {
+          "state": "FL",
+          "kind": "enforcement",
+          "flag": "watch",
+          "text": "No platform has publicly confirmed compliance with Attorney General James Uthmeier's October 23 deadline for Google, Meta, Reddit, Snap and TikTok to stop running sweepstakes casino ads, and no follow up action from the attorney general's office has been found.",
+          "sources": []
+        },
+        {
+          "state": "AR",
+          "kind": "enforcement",
+          "flag": "watch",
+          "text": "No new filing was found in Attorney General Tim Griffin's gambling suit against VGW Holdings over its Chumba Casino, LuckyLand Casino and Global Poker platforms.",
+          "sources": []
+        },
+        {
+          "state": "US",
+          "kind": "industry",
+          "flag": "info",
+          "text": "Stake.us told customers it will stop accepting new US account registrations starting December 11, 2026, framing the move as a transition toward a different operating structure, according to Bloomberg reporting. The freeze follows a December 1 update to Stake.us's own excluded-states list that added Texas, California, Michigan and Georgia, all states this watch tracks, bringing no stated legal trigger in either case; industry coverage frames both moves as a pullback ahead of unresolved state litigation and legislation rather than a response to any single law or lawsuit. Existing account holders in non-excluded states are not reported as affected.",
+          "sources": [
+            {
+              "title": "Deadspin Legal News, Stake.us sets deadline to end U.S. registrations",
+              "url": "https://deadspin.com/sweepstakes-casinos/legal-news/stake-us-sets-deadline-to-end-u-s-registrations/"
+            },
+            {
+              "title": "Deadspin Legal News, Stake.us removes five more states from its sweepstakes casino footprint",
+              "url": "https://deadspin.com/sweepstakes-casinos/legal-news/stake-us-removes-five-more-states-from-its-sweepstakes-casino-footprint/"
+            }
+          ]
+        },
+        {
+          "state": "US",
+          "kind": "tribal",
+          "flag": "info",
+          "text": "A search of recent Federal Register documents for tribal state gaming compact notices found none dated within the last seven days; the most recently indexed Indian Affairs Bureau notice remains from earlier in 2026.",
+          "sources": [
+            {
+              "title": "Federal Register, Indian Affairs Bureau index",
+              "url": "https://www.federalregister.gov/index/2026/indian-affairs-bureau"
+            }
+          ]
+        },
+        {
+          "state": "US",
+          "kind": "industry",
+          "flag": "info",
+          "text": "Searches this week across all remaining priority states, Virginia, Georgia, South Carolina, Texas, Ohio, Maryland, Mississippi, New York, New Jersey, California, Connecticut, Montana, Louisiana, Michigan, Washington, Illinois, North Carolina, Nevada and Wisconsin, and all lower activity states, Alabama, Alaska, Arkansas, Colorado, Idaho, Indiana, Kansas, Kentucky, Maine, Nebraska, New Hampshire, New Mexico, North Dakota, Oregon, Rhode Island, South Dakota, Tennessee, Vermont and Wyoming, found nothing dated within the last seven days beyond the items above. Kentucky's House Bill 594 ban shows no revival or new challenge, no enforcement or rulemaking news has appeared from Indiana, Maine or Tennessee since their sweepstakes bans took effect, and Missouri's Torch Electronics 30 day compliance clock from Attorney General Catherine Hanaway's November notice, reported on this page December 11, continued running with no confirmed response or new filing found. General searches for Pace-O-Matic, Torch Electronics and Great Lakes Amusement by name returned nothing dated this week beyond what this page already reports.",
+          "sources": []
+        }
+      ]
+    },
+    {
       "date": "2026-12-11",
       "run": "priority",
       "headline": "Missouri's attorney general produced today's substantive development, accusing Torch Electronics of violating its 13.5 million dollar settlement by installing slot machines at newly formed shell nonprofits operating out of for-profit businesses, a notice that starts a 30 day compliance clock under renewed threat of prosecution. The legislative feed's fresh scan added one new record and one changed record, both incidental matches with nothing to do with skill games or sweepstakes gaming. Pennsylvania, Oklahoma, Iowa, Wyoming, Kentucky, Florida, Arkansas, the North Carolina Supreme Court case and the remaining priority and lower activity states held steady, with nothing dated within the last seven days found beyond the Missouri item.",
