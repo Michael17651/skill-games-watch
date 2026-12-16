@@ -1,6 +1,6 @@
 {
-  "generated_utc": "2026-12-15T06:55:25+00:00",
-  "count": 320,
+  "generated_utc": "2026-12-16T04:28:55+00:00",
+  "count": 321,
   "bills": [
     {
       "bill_number": "AB831",
@@ -3308,7 +3308,7 @@
       "url": "https://legiscan.com/IL/bill/HB5452/2025",
       "bill_id": "2110356",
       "change_hash": "841b4316c6990cdfe425ed2ba19e630c",
-      "relevance": 78,
+      "relevance": 77,
       "matched": [
         "\"video gaming terminal\""
       ],
@@ -4560,7 +4560,7 @@
       "url": "https://legiscan.com/MS/bill/HB1527/2026",
       "bill_id": "2089388",
       "change_hash": "6aafc00af7824e74f87075835eb5cb35",
-      "relevance": 82,
+      "relevance": 81,
       "matched": [
         "\"sweepstakes\""
       ],
@@ -6945,17 +6945,17 @@
       "subject_terms": []
     },
     {
-      "state": "VA",
       "bill_number": "SB604",
-      "title": "Charitable gaming; common interest communities, bingo.",
       "description": "Charitable gaming; common interest communities; bingo. Allows common interest communities that qualify for deductions pursuant to \u00c2\u00a7 277 of the Internal Revenue Code and that are solely available to residents age 55 or older to become qualified organizations, subject to certain registration requirements, for the purposes of conducting bingo in accordance with the rules and regulations of the Department of Agriculture and Consumer Services.",
-      "status": 1,
-      "status_date": "2026-01-14",
       "last_action": "Left in Finance and Appropriations",
       "last_action_date": "2026-11-17",
-      "url": "https://legiscan.com/VA/bill/SB604/2027",
-      "state_link": "https://lis.virginia.gov/bill-details/20271/SB604",
       "session": "2027 Regular Session",
+      "state": "VA",
+      "state_link": "https://lis.virginia.gov/bill-details/20271/SB604",
+      "status": 1,
+      "status_date": "2026-01-14",
+      "title": "Charitable gaming; common interest communities, bingo.",
+      "url": "https://legiscan.com/VA/bill/SB604/2027",
       "bill_id": "2160656",
       "change_hash": "8ef2bf0e8cf2d177049f7585597f9573",
       "relevance": 96,
@@ -7006,6 +7006,28 @@
       "relevance": 97,
       "matched": [
         "\"electronic gaming device\""
+      ],
+      "tier": "secondary",
+      "subject_terms": []
+    },
+    {
+      "state": "VA",
+      "bill_number": "SB880",
+      "title": "Virginia Lottery; casinos; internet gaming authorized; penalties.",
+      "description": "Virginia Lottery; casinos; internet gaming authorized; penalties. Authorizes internet gaming in the Commonwealth to be regulated by the Virginia Lottery Board (the Board). The bill requires a casino gaming operator that intends to conduct internet gaming to submit a separate notice of intent to the Director of the Virginia Lottery for each internet gaming platform that it intends to offer accompanied by a $5 million fee that is to be deposited into the Internet Gaming Fee Holding Fund for the purpose of funding start-up costs and other costs associated with the implementation and creation of a gaming commission. The bill permits the Board to issue an internet gaming operator license to a casino gaming operator that submits an application on forms approved by the Board, meets certain qualifications, and pays an initial licensing fee of $1 million. The tax rate is set at 15 percent of an internet gaming operator's adjusted gross internet gaming revenue, with two and one half percent of the tax revenue allocated to the Problem Gambling Treatment and Support Fund and two percent to the Gaming Proceeds Fund for the administration and regulation of internet gaming and, until July 1, 2038, two and one-half percent allocated to the Internet Lottery Hold Harmless Fund, and with the remaining 93 percent before July 1, 2038, and 95.5 percent after July 1, 2038, allocated to the general fund. With the exception of the provisions regarding the submission of a notice of intent and fee, the bill has a delayed effective date of October 1, 2028, unless a combined gaming agency in the Commonwealth becomes operational before such date.",
+      "status": 1,
+      "status_date": "2026-12-11",
+      "last_action": "Referred to Committee on General Laws and Technology",
+      "last_action_date": "2026-12-11",
+      "url": "https://legiscan.com/VA/bill/SB880/2027",
+      "state_link": "https://lis.virginia.gov/bill-details/20271/SB880",
+      "session": "2027 Regular Session",
+      "bill_id": "2168851",
+      "change_hash": "4f7fb83ff5daa7b81f59c038619d7406",
+      "relevance": 88,
+      "matched": [
+        "\"dual currency\"",
+        "\"sweepstakes\""
       ],
       "tier": "secondary",
       "subject_terms": []
