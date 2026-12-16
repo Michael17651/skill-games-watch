@@ -1,6 +1,6 @@
 {
-  "generated_utc": "2026-12-16T04:28:55+00:00",
-  "count": 321,
+  "generated_utc": "2026-12-16T19:34:49+00:00",
+  "count": 318,
   "bills": [
     {
       "bill_number": "AB831",
@@ -3308,7 +3308,7 @@
       "url": "https://legiscan.com/IL/bill/HB5452/2025",
       "bill_id": "2110356",
       "change_hash": "841b4316c6990cdfe425ed2ba19e630c",
-      "relevance": 77,
+      "relevance": 78,
       "matched": [
         "\"video gaming terminal\""
       ],
@@ -4560,7 +4560,7 @@
       "url": "https://legiscan.com/MS/bill/HB1527/2026",
       "bill_id": "2089388",
       "change_hash": "6aafc00af7824e74f87075835eb5cb35",
-      "relevance": 81,
+      "relevance": 82,
       "matched": [
         "\"sweepstakes\""
       ],
@@ -5300,69 +5300,6 @@
       "relevance": 86,
       "matched": [
         "\"amusement device\""
-      ],
-      "tier": "secondary",
-      "subject_terms": []
-    },
-    {
-      "bill_number": "HB1546",
-      "description": "Repealing the business profits tax.",
-      "last_action": "Inexpedient to Legislate: Motion Adopted Voice Vote 02/05/2026 House Journal  3 P. 23",
-      "last_action_date": "2026-02-05",
-      "session": "2026 Regular Session",
-      "state": "NH",
-      "state_link": "https://gc.nh.gov/bill_status/legacy/bs2016/bill_status.aspx?lsr=2789&sy=2026&sortoption=&txtsessionyear=2026&txtbillnumber=HB1546",
-      "status": 1,
-      "status_date": "2025-12-10",
-      "title": "Repealing the business profits tax.",
-      "url": "https://legiscan.com/NH/bill/HB1546/2026",
-      "bill_id": "2057742",
-      "change_hash": "585ca109394eb29932ff0ef4656375ee",
-      "relevance": 86,
-      "matched": [
-        "\"sweepstakes\""
-      ],
-      "tier": "secondary",
-      "subject_terms": []
-    },
-    {
-      "bill_number": "HB1629",
-      "description": "Repealing the business enterprise tax.",
-      "last_action": "Inexpedient to Legislate: Motion Adopted Voice Vote 02/05/2026 House Journal  3 P. 23",
-      "last_action_date": "2026-02-06",
-      "session": "2026 Regular Session",
-      "state": "NH",
-      "state_link": "https://gc.nh.gov/bill_status/legacy/bs2016/bill_status.aspx?lsr=3001&sy=2026&sortoption=&txtsessionyear=2026&txtbillnumber=HB1629",
-      "status": 1,
-      "status_date": "2025-12-10",
-      "title": "Repealing the business enterprise tax.",
-      "url": "https://legiscan.com/NH/bill/HB1629/2026",
-      "bill_id": "2057748",
-      "change_hash": "b47e0e868a108989e1ad54e6cea1b430",
-      "relevance": 88,
-      "matched": [
-        "\"sweepstakes\""
-      ],
-      "tier": "secondary",
-      "subject_terms": []
-    },
-    {
-      "bill_number": "HB728",
-      "description": "Authorizing video lottery terminals at charity gaming facilities and repealing historic horse racing licensing.",
-      "last_action": "Inexpedient to Legislate: Motion Adopted Voice Vote 01/07/2026 House Journal  1 P. 80",
-      "last_action_date": "2026-01-07",
-      "session": "2026 Regular Session",
-      "state": "NH",
-      "state_link": "https://gc.nh.gov/bill_status/legacy/bs2016/bill_status.aspx?lsr=720&sy=2026&sortoption=&txtsessionyear=2026&txtbillnumber=HB728",
-      "status": 1,
-      "status_date": "2025-01-22",
-      "title": "Authorizing video lottery terminals at charity gaming facilities and repealing historic horse racing licensing.",
-      "url": "https://legiscan.com/NH/bill/HB728/2026",
-      "bill_id": "2064477",
-      "change_hash": "dcb81a69d2f7dc76ad814666b69e12d0",
-      "relevance": 98,
-      "matched": [
-        "\"electronic gaming device\""
       ],
       "tier": "secondary",
       "subject_terms": []
@@ -7011,17 +6948,17 @@
       "subject_terms": []
     },
     {
-      "state": "VA",
       "bill_number": "SB880",
-      "title": "Virginia Lottery; casinos; internet gaming authorized; penalties.",
       "description": "Virginia Lottery; casinos; internet gaming authorized; penalties. Authorizes internet gaming in the Commonwealth to be regulated by the Virginia Lottery Board (the Board). The bill requires a casino gaming operator that intends to conduct internet gaming to submit a separate notice of intent to the Director of the Virginia Lottery for each internet gaming platform that it intends to offer accompanied by a $5 million fee that is to be deposited into the Internet Gaming Fee Holding Fund for the purpose of funding start-up costs and other costs associated with the implementation and creation of a gaming commission. The bill permits the Board to issue an internet gaming operator license to a casino gaming operator that submits an application on forms approved by the Board, meets certain qualifications, and pays an initial licensing fee of $1 million. The tax rate is set at 15 percent of an internet gaming operator's adjusted gross internet gaming revenue, with two and one half percent of the tax revenue allocated to the Problem Gambling Treatment and Support Fund and two percent to the Gaming Proceeds Fund for the administration and regulation of internet gaming and, until July 1, 2038, two and one-half percent allocated to the Internet Lottery Hold Harmless Fund, and with the remaining 93 percent before July 1, 2038, and 95.5 percent after July 1, 2038, allocated to the general fund. With the exception of the provisions regarding the submission of a notice of intent and fee, the bill has a delayed effective date of October 1, 2028, unless a combined gaming agency in the Commonwealth becomes operational before such date.",
-      "status": 1,
-      "status_date": "2026-12-11",
       "last_action": "Referred to Committee on General Laws and Technology",
       "last_action_date": "2026-12-11",
-      "url": "https://legiscan.com/VA/bill/SB880/2027",
-      "state_link": "https://lis.virginia.gov/bill-details/20271/SB880",
       "session": "2027 Regular Session",
+      "state": "VA",
+      "state_link": "https://lis.virginia.gov/bill-details/20271/SB880",
+      "status": 1,
+      "status_date": "2026-12-11",
+      "title": "Virginia Lottery; casinos; internet gaming authorized; penalties.",
+      "url": "https://legiscan.com/VA/bill/SB880/2027",
       "bill_id": "2168851",
       "change_hash": "4f7fb83ff5daa7b81f59c038619d7406",
       "relevance": 88,
