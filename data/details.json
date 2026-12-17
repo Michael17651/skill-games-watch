@@ -1483,14 +1483,14 @@
   },
   "2045333": {
     "bill_number": "HB476",
-    "description": "To amend sections 109.32, 2915.01, 2915.07, 2915.08, 2915.081, 2915.082, 2915.092, 2915.093, 2915.10, 2915.101, and 2915.14; to amend, for the purpose of adopting a new section number as indicated in parentheses, section 2915.092 (2915.16); and to enact sections 2915.17, 2915.18, 2915.19, and 2915.20 of the Revised Code to authorize online raffles and make related changes to the Charitable Gaming Law and to declare an emergency.",
-    "last_action": "Referred to committee: Select Committee on Gaming",
-    "last_action_date": "2026-02-11",
+    "description": "To amend sections 109.32, 109.572, 2915.01, 2915.07, 2915.08, 2915.081, 2915.082, 2915.092, 2915.093, 2915.10, 2915.101, and 2915.14; to amend, for the purpose of adopting a new section number as indicated in parentheses, section 2915.092 (2915.16); and to enact sections 2915.17, 2915.18, and 2915.19 of the Revised Code to authorize online raffles and make other changes to the Charitable Gaming Law.",
+    "last_action": "Reported - Substitute: Select Committee on Gaming",
+    "last_action_date": "2026-12-16",
     "session": "136th General Assembly",
     "state": "OH",
     "state_link": "https://www.legislature.ohio.gov/legislation/136/hb476",
-    "status": 2,
-    "status_date": "2025-11-19",
+    "status": 3,
+    "status_date": "2026-12-16",
     "title": "Authorize online raffles under the Charitable Gaming Law",
     "url": "https://legiscan.com/OH/bill/HB476/2025"
   },
@@ -4130,7 +4130,7 @@
     "state_link": "https://lis.virginia.gov/bill-details/20271/SB880",
     "status": 1,
     "status_date": "2026-12-11",
-    "title": "Virginia Lottery; casinos; internet gaming authorized; penalties.",
+    "title": "Virginia Lottery; casinos, internet gaming authorized, penalties, report.",
     "url": "https://legiscan.com/VA/bill/SB880/2027"
   }
 }

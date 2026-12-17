@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-16T19:34:49+00:00",
+  "generated_utc": "2026-12-17T15:57:38+00:00",
   "count": 318,
   "bills": [
     {
@@ -5601,20 +5601,20 @@
       "subject_terms": []
     },
     {
-      "bill_number": "HB476",
-      "description": "To amend sections 109.32, 2915.01, 2915.07, 2915.08, 2915.081, 2915.082, 2915.092, 2915.093, 2915.10, 2915.101, and 2915.14; to amend, for the purpose of adopting a new section number as indicated in parentheses, section 2915.092 (2915.16); and to enact sections 2915.17, 2915.18, 2915.19, and 2915.20 of the Revised Code to authorize online raffles and make related changes to the Charitable Gaming Law and to declare an emergency.",
-      "last_action": "Referred to committee: Select Committee on Gaming",
-      "last_action_date": "2026-02-11",
-      "session": "136th General Assembly",
       "state": "OH",
-      "state_link": "https://www.legislature.ohio.gov/legislation/136/hb476",
-      "status": 2,
-      "status_date": "2025-11-19",
+      "bill_number": "HB476",
       "title": "Authorize online raffles under the Charitable Gaming Law",
+      "description": "To amend sections 109.32, 109.572, 2915.01, 2915.07, 2915.08, 2915.081, 2915.082, 2915.092, 2915.093, 2915.10, 2915.101, and 2915.14; to amend, for the purpose of adopting a new section number as indicated in parentheses, section 2915.092 (2915.16); and to enact sections 2915.17, 2915.18, and 2915.19 of the Revised Code to authorize online raffles and make other changes to the Charitable Gaming Law.",
+      "status": 3,
+      "status_date": "2026-12-16",
+      "last_action": "Reported - Substitute: Select Committee on Gaming",
+      "last_action_date": "2026-12-16",
       "url": "https://legiscan.com/OH/bill/HB476/2025",
+      "state_link": "https://www.legislature.ohio.gov/legislation/136/hb476",
+      "session": "136th General Assembly",
       "bill_id": "2045333",
-      "change_hash": "b0946150dba39a2c29f419faa777b26e",
-      "relevance": 98,
+      "change_hash": "bd2bc7c8e3e6d385bdd542c6b8e4ce7f",
+      "relevance": 97,
       "matched": [
         "\"amusement machine\"",
         "\"sweepstakes\""
@@ -6948,19 +6948,19 @@
       "subject_terms": []
     },
     {
-      "bill_number": "SB880",
-      "description": "Virginia Lottery; casinos; internet gaming authorized; penalties. Authorizes internet gaming in the Commonwealth to be regulated by the Virginia Lottery Board (the Board). The bill requires a casino gaming operator that intends to conduct internet gaming to submit a separate notice of intent to the Director of the Virginia Lottery for each internet gaming platform that it intends to offer accompanied by a $5 million fee that is to be deposited into the Internet Gaming Fee Holding Fund for the purpose of funding start-up costs and other costs associated with the implementation and creation of a gaming commission. The bill permits the Board to issue an internet gaming operator license to a casino gaming operator that submits an application on forms approved by the Board, meets certain qualifications, and pays an initial licensing fee of $1 million. The tax rate is set at 15 percent of an internet gaming operator's adjusted gross internet gaming revenue, with two and one half percent of the tax revenue allocated to the Problem Gambling Treatment and Support Fund and two percent to the Gaming Proceeds Fund for the administration and regulation of internet gaming and, until July 1, 2038, two and one-half percent allocated to the Internet Lottery Hold Harmless Fund, and with the remaining 93 percent before July 1, 2038, and 95.5 percent after July 1, 2038, allocated to the general fund. With the exception of the provisions regarding the submission of a notice of intent and fee, the bill has a delayed effective date of October 1, 2028, unless a combined gaming agency in the Commonwealth becomes operational before such date.",
-      "last_action": "Referred to Committee on General Laws and Technology",
-      "last_action_date": "2026-12-11",
-      "session": "2027 Regular Session",
       "state": "VA",
-      "state_link": "https://lis.virginia.gov/bill-details/20271/SB880",
+      "bill_number": "SB880",
+      "title": "Virginia Lottery; casinos, internet gaming authorized, penalties, report.",
+      "description": "Virginia Lottery; casinos; internet gaming authorized; penalties. Authorizes internet gaming in the Commonwealth to be regulated by the Virginia Lottery Board (the Board). The bill requires a casino gaming operator that intends to conduct internet gaming to submit a separate notice of intent to the Director of the Virginia Lottery for each internet gaming platform that it intends to offer accompanied by a $5 million fee that is to be deposited into the Internet Gaming Fee Holding Fund for the purpose of funding start-up costs and other costs associated with the implementation and creation of a gaming commission. The bill permits the Board to issue an internet gaming operator license to a casino gaming operator that submits an application on forms approved by the Board, meets certain qualifications, and pays an initial licensing fee of $1 million. The tax rate is set at 15 percent of an internet gaming operator's adjusted gross internet gaming revenue, with two and one half percent of the tax revenue allocated to the Problem Gambling Treatment and Support Fund and two percent to the Gaming Proceeds Fund for the administration and regulation of internet gaming and, until July 1, 2038, two and one-half percent allocated to the Internet Lottery Hold Harmless Fund, and with the remaining 93 percent before July 1, 2038, and 95.5 percent after July 1, 2038, allocated to the general fund. With the exception of the provisions regarding the submission of a notice of intent and fee, the bill has a delayed effective date of October 1, 2028, unless a combined gaming agency in the Commonwealth becomes operational before such date.",
       "status": 1,
       "status_date": "2026-12-11",
-      "title": "Virginia Lottery; casinos; internet gaming authorized; penalties.",
+      "last_action": "Referred to Committee on General Laws and Technology",
+      "last_action_date": "2026-12-11",
       "url": "https://legiscan.com/VA/bill/SB880/2027",
+      "state_link": "https://lis.virginia.gov/bill-details/20271/SB880",
+      "session": "2027 Regular Session",
       "bill_id": "2168851",
-      "change_hash": "4f7fb83ff5daa7b81f59c038619d7406",
+      "change_hash": "827fc9f0ef02632201d5443991004199",
       "relevance": 88,
       "matched": [
         "\"dual currency\"",
