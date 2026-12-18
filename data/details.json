@@ -1029,8 +1029,8 @@
   "2010890": {
     "bill_number": "HB180",
     "description": "To amend sections 718.01, 3501.11, 3501.22, 3501.28, and 5747.01; to enact section 3501.281; and to repeal section 3501.36 of the Revised Code to modify the law governing the employment of precinct election officials.",
-    "last_action": "Introduced",
-    "last_action_date": "2026-12-07",
+    "last_action": "Referred to committee: General Government",
+    "last_action_date": "2026-12-16",
     "session": "136th General Assembly",
     "state": "OH",
     "state_link": "https://www.legislature.ohio.gov/legislation/136/hb180",
@@ -4081,6 +4081,19 @@
     "title": "Sales Tax Amendments",
     "url": "https://legiscan.com/UT/bill/SB0020/2027"
   },
+  "2166312": {
+    "bill_number": "HB2010",
+    "description": "Pickup trucks; height; splash guards",
+    "last_action": "Prefile",
+    "last_action_date": "2026-12-04",
+    "session": "Fifty-eighth Legislature - First Regular Session (2027)",
+    "state": "AZ",
+    "state_link": "https://apps.azleg.gov/BillStatus/BillOverview/85800",
+    "status": 0,
+    "status_date": null,
+    "title": "Pickup trucks; height; splash guards",
+    "url": "https://legiscan.com/AZ/bill/HB2010/2027"
+  },
   "2167023": {
     "bill_number": "AB67",
     "description": "An act to add Chapter 6.8 (commencing with Section 20660) to Division 8 of the Business and Professions Code, relating to business.",
@@ -4132,5 +4145,18 @@
     "status_date": "2026-12-11",
     "title": "Virginia Lottery; casinos, internet gaming authorized, penalties, report.",
     "url": "https://legiscan.com/VA/bill/SB880/2027"
+  },
+  "2170395": {
+    "bill_number": "SB0085",
+    "description": "Airspace Amendments",
+    "last_action": "LFA/ bill sent to agencies for fiscal input for SB0085 in Legislative Fiscal Agency",
+    "last_action_date": "2026-12-17",
+    "session": "2027 General Session",
+    "state": "UT",
+    "state_link": "https://le.utah.gov/~2027/bills/static/SB0085.html",
+    "status": 0,
+    "status_date": null,
+    "title": "Airspace Amendments",
+    "url": "https://legiscan.com/UT/bill/SB0085/2027"
   }
 }
