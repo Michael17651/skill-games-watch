@@ -13,6 +13,153 @@
   ],
   "entries": [
     {
+      "date": "2026-12-18",
+      "run": "priority",
+      "headline": "This week brought no legislative or enforcement movement in Pennsylvania, Oklahoma, Iowa or Wyoming, but the sector kept retreating under pressure, with Stake.us freezing new United States account registrations on December 11 and VGW Holdings launching a player safety hub on December 15, while Nebraska became the first lower activity state to see any activity at all this week, after Attorney General Mike Hilgers sued 13 sweepstakes and social casino companies in Platte County District Court on December 15. Today's run adds that Nebraska suit and corrects how this page described Virginia's prefiled Senate Bill 880: rather than an incidental match, it pairs a dual currency sweepstakes ban taking effect October 1, 2028 with legalized online casinos under the Virginia Lottery Board. The legislative feed's fresh scan, generated yesterday afternoon, carried zero new records and two changed records, neither a primary match. The North Carolina Supreme Court's own docket still shows no opinion in No Limit Games v. Sheriff of Robeson County, more than fourteen weeks past argument, and the remaining standing watch items held steady.",
+      "items": [
+        {
+          "state": "US",
+          "kind": "legislation",
+          "flag": "info",
+          "text": "The legislative feed's fresh scan, generated at 15:57 UTC on December 17, 2026, raised totals to 318 matching bills, 87 primary and 231 secondary, with zero new records and two changed records, neither a primary match. One changed record, Ohio House Bill 476, authorizing online raffles under the charitable gaming law, moved to a substitute reported out of the Select Committee on Gaming December 16 and matched the feed only on an incidental phrase; it has no connection to skill games or dual currency sweepstakes gaming. The other changed record, Virginia Senate Bill 880, is covered as its own item below.",
+          "sources": [
+            {
+              "title": "LegiScan",
+              "url": "https://legiscan.com/legiscan"
+            }
+          ]
+        },
+        {
+          "state": "NE",
+          "kind": "enforcement",
+          "flag": "action",
+          "text": "Nebraska Attorney General Mike Hilgers sued 13 social and sweepstakes casino companies in Platte County District Court on December 15, 2026, the first enforcement or legislative activity this watch has found in Nebraska. The defendants include five entities tied to VGW, operator of Chumba Casino and LuckyLand Casino, B-Two Operations and B2 Services OU, operators of Hello Millions and McLuck, High 5 Entertainment, Sweepsteaks Limited and EasyGo Group Holdings, parents of Stake.us, and Yellow Social Interactive and YSI US, parent of Pulsz. The suit alleges the platforms offer unlicensed casino style gambling disguised as sweepstakes, violating the Nebraska Consumer Protection Act and the Uniform Deceptive Trade Practices Act, and asks the court to permanently bar the companies from offering, advertising or processing payments for their products in Nebraska. It follows Hilgers's separate suit against Kalshi over sports event contracts, filed in Lancaster County District Court four days earlier. VGW said it was surprised and disappointed and rejected the claims.",
+          "sources": [
+            {
+              "title": "SBC Americas, Nebraska sweepstakes casinos next for lawsuits after Kalshi filing",
+              "url": "https://sbcamericas.com/2026/12/16/nebraska-sues-sweepstakes-operators/"
+            },
+            {
+              "title": "Covers.com, Nebraska Attorney General Sues Sweepstakes Companies",
+              "url": "https://www.covers.com/industry/nebraska-attorney-general-sues-sweepstakes-companies-dec-16-2026"
+            }
+          ]
+        },
+        {
+          "state": "VA",
+          "bill": "SB 880",
+          "kind": "legislation",
+          "flag": "watch",
+          "text": "Senate Bill 880, prefiled December 11 by Senator Mamie Locke, would ban dual currency sweepstakes play under a new section of the lottery code, reaching payment processors, financial institutions and game suppliers, with civil penalties up to 100,000 dollars for a first violation and 250,000 dollars after that. The ban would take effect October 1, 2028, unless Virginia stands up a combined gaming agency sooner, and it is paired with legalized, regulated online casinos for existing land based operators under the Virginia Lottery Board, reviving a push that stalled when the 2026 session adjourned without reconciling Locke's Senate Bill 118 and Delegate Marcus Simon's House Bill 161. The General Assembly reconvenes January 13, 2027, and the bill goes first to the Senate Committee on General Laws and Technology. This corrects the December 16 entry on this page, which described the bill as an incidental match unrelated to sweepstakes gaming.",
+          "sources": [
+            {
+              "title": "Casinos.com, Slow-Rolling the Ban: Virginia's SB880 Gives Sweepstakes Casinos Until 2028",
+              "url": "https://www.casinos.com/us/news/slow-rolling-the-ban-virginia-s-sb880-gives-sweepstakes-casinos-until-2028"
+            },
+            {
+              "title": "Deadspin Legal News, Virginia's Sweepstakes Casino Ban Is Back on the 2027 Agenda",
+              "url": "https://deadspin.com/sweepstakes-casinos/legal-news/virginias-sweepstakes-casino-ban-is-back-on-the-2027-agenda/"
+            }
+          ]
+        },
+        {
+          "state": "PA",
+          "kind": "legislation",
+          "flag": "watch",
+          "text": "No new committee action, bill or confirmed General Assembly convening date beyond what this page already reports was found; the chamber's next session begins in January 2027.",
+          "sources": []
+        },
+        {
+          "state": "PA",
+          "kind": "enforcement",
+          "flag": "watch",
+          "text": "A direct check of the State Police newsroom found no release posted after December 4, and none of the releases since then concern skill games or sweepstakes enforcement.",
+          "sources": [
+            {
+              "title": "Pennsylvania State Police, newsroom",
+              "url": "https://www.pa.gov/agencies/psp/newsroom.html"
+            }
+          ]
+        },
+        {
+          "state": "OK",
+          "bill": "SB 1589",
+          "kind": "industry",
+          "flag": "watch",
+          "text": "Oklahoma's felony ban on Sweeps Coin play continued through its forty eighth day in effect. No new enforcement guidance from Attorney General Gentner Drummond's office and no legal challenge to SB 1589 were found.",
+          "sources": []
+        },
+        {
+          "state": "IA",
+          "bill": "SF 2289",
+          "kind": "regulator",
+          "flag": "watch",
+          "text": "No cease and desist order against a dual currency sweepstakes operator was found since the Racing and Gaming Commission's authority took effect July 1.",
+          "sources": []
+        },
+        {
+          "state": "WY",
+          "bill": "27LSO-0098",
+          "kind": "legislation",
+          "flag": "watch",
+          "text": "No further movement was found beyond the Management Council's November 23 vote to sponsor the draft felony sweepstakes casino bill for the 2027 session.",
+          "sources": []
+        },
+        {
+          "state": "US",
+          "kind": "court",
+          "flag": "watch",
+          "text": "A direct check of the North Carolina Supreme Court's own docket confirmed No Limit Games v. Sheriff of Robeson County remains open with no opinion filed, now more than fourteen weeks after the September 9 argument. The most recent docket entry remains the September 1, 2026 filing by counsel for the plaintiff-appellant.",
+          "sources": [
+            {
+              "title": "NC Supreme Court docket, No Limit Games v. Sheriff of Robeson County",
+              "url": "https://appellate.nccourts.org/dockets.php?court=1&docket=1-2025-0047-001&pdf=1&a=0&dev=1"
+            }
+          ]
+        },
+        {
+          "state": "FL",
+          "kind": "enforcement",
+          "flag": "watch",
+          "text": "No platform has publicly confirmed compliance with Attorney General James Uthmeier's October 23 deadline for Google, Meta, Reddit, Snap and TikTok to stop running sweepstakes casino ads, and no follow up action from the attorney general's office has been found.",
+          "sources": []
+        },
+        {
+          "state": "AR",
+          "kind": "enforcement",
+          "flag": "watch",
+          "text": "No new filing was found in Attorney General Tim Griffin's gambling suit against VGW Holdings over its Chumba Casino, LuckyLand Casino and Global Poker platforms.",
+          "sources": []
+        },
+        {
+          "state": "MO",
+          "kind": "enforcement",
+          "flag": "watch",
+          "text": "Torch Electronics' 30 day compliance clock, started by Attorney General Catherine Hanaway's notice reported on this page December 11, continued running with no confirmed response or new filing found.",
+          "sources": []
+        },
+        {
+          "state": "US",
+          "kind": "tribal",
+          "flag": "info",
+          "text": "A search of recent Federal Register documents for tribal state gaming compact notices found none dated within the last seven days; the most recently indexed Indian Affairs Bureau notice remains the November 18 Class III compact extension between the Picayune Rancheria of Chukchansi Indians and California.",
+          "sources": [
+            {
+              "title": "Federal Register, Indian Affairs Bureau index",
+              "url": "https://www.federalregister.gov/index/2026/indian-affairs-bureau"
+            }
+          ]
+        },
+        {
+          "state": "US",
+          "kind": "industry",
+          "flag": "info",
+          "text": "Searches today across the remaining priority states, Georgia, South Carolina, Texas, Ohio, Maryland, Mississippi, New York, New Jersey, California, Connecticut, Montana, Louisiana, Michigan, Washington, Illinois, North Carolina, Nevada and Wisconsin, and the lower activity states, Alabama, Alaska, Arkansas, Colorado, Idaho, Indiana, Kansas, Kentucky, Maine, New Hampshire, New Mexico, North Dakota, Oregon, Rhode Island, South Dakota, Tennessee, Vermont and Wyoming, found nothing dated within the last seven days beyond the items above. Kentucky's House Bill 594 ban shows no revival or new challenge, no enforcement or rulemaking news has appeared from Indiana, Maine or Tennessee since their sweepstakes bans took effect, and general searches for Pace-O-Matic, Torch Electronics and Great Lakes Amusement by name returned nothing dated this week beyond what this page already reports.",
+          "sources": []
+        }
+      ]
+    },
+    {
       "date": "2026-12-17",
       "run": "priority",
       "headline": "Another quiet day across all 43 states and at the federal level, with the sector's only development an industry move rather than a legal one: VGW Holdings launched a player safety hub across Chumba Casino, LuckyLand Casino and Global Poker on December 15, responding to broader pressure on dual currency sweepstakes operators without changing the model itself. The legislative feed's freshest scan, generated at 19:34 UTC on December 16, carried zero new and zero changed records. A direct check of the North Carolina Supreme Court's own docket confirmed no opinion yet in No Limit Games v. Sheriff of Robeson County, now more than fourteen weeks past argument, and a direct check of the Pennsylvania State Police newsroom found no release related to skill games or sweepstakes since December 4. Oklahoma, Iowa, Wyoming, Kentucky, Florida, Arkansas, Missouri's Torch Electronics compliance clock and the remaining priority and lower activity states held steady, with nothing else dated within the last seven days found.",
