@@ -1484,8 +1484,8 @@
   "2045333": {
     "bill_number": "HB476",
     "description": "To amend sections 109.32, 109.572, 2915.01, 2915.07, 2915.08, 2915.081, 2915.082, 2915.092, 2915.093, 2915.10, 2915.101, and 2915.14; to amend, for the purpose of adopting a new section number as indicated in parentheses, section 2915.092 (2915.16); and to enact sections 2915.17, 2915.18, and 2915.19 of the Revised Code to authorize online raffles and make other changes to the Charitable Gaming Law.",
-    "last_action": "Reported - Substitute: Select Committee on Gaming",
-    "last_action_date": "2026-12-16",
+    "last_action": "Sent To The Governor",
+    "last_action_date": "2026-12-21",
     "session": "136th General Assembly",
     "state": "OH",
     "state_link": "https://www.legislature.ohio.gov/legislation/136/hb476",
@@ -4067,6 +4067,19 @@
     "status_date": null,
     "title": "Creates provisions relating to chatbots",
     "url": "https://legiscan.com/MO/bill/SB146/2027"
+  },
+  "2166119": {
+    "bill_number": "SB553",
+    "description": "Enacts provisions regarding private social poker clubs",
+    "last_action": "Prefiled",
+    "last_action_date": "2026-12-03",
+    "session": "2027 Regular Session",
+    "state": "MO",
+    "state_link": "https://www.senate.mo.gov/BillTracking/Bills/Billinformation?year=2027&billid=2143",
+    "status": 0,
+    "status_date": null,
+    "title": "Enacts provisions regarding private social poker clubs",
+    "url": "https://legiscan.com/MO/bill/SB553/2027"
   },
   "2166298": {
     "bill_number": "SB0020",
