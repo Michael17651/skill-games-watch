@@ -1,6 +1,6 @@
 {
-  "generated_utc": "2026-12-23T16:48:35+00:00",
-  "count": 323,
+  "generated_utc": "2026-12-24T16:43:33+00:00",
+  "count": 324,
   "bills": [
     {
       "bill_number": "AB831",
@@ -1266,6 +1266,30 @@
       "relevance": 100,
       "matched": [
         "\"sweepstakes casino\"",
+        "\"sweepstakes\""
+      ],
+      "tier": "primary",
+      "subject_terms": [
+        "sweepstakes"
+      ]
+    },
+    {
+      "state": "NY",
+      "bill_number": "A00150",
+      "title": "Enacts the \"no gambling ads for kids act\" under which certain covered platforms and social media platforms are prohibited from advertising a service permitting gaming-related gambling, predictive market wagering, online sweepstakes gaming, sports-related gambling, and/or traditional online gambling to minors.",
+      "description": "Enacts the \"no gambling ads for kids act\" under which certain covered platforms and social media platforms are prohibited from advertising a service permitting gaming-related gambling, predictive market wagering, online sweepstakes gaming, sports-related gambling, and/or traditional online gambling to minors.",
+      "status": 1,
+      "status_date": "2027-01-06",
+      "last_action": "referred to consumer affairs and protection",
+      "last_action_date": "2027-01-06",
+      "url": "https://legiscan.com/NY/bill/A00150/2027",
+      "state_link": "https://www.nysenate.gov/legislation/bills/2027/A150",
+      "session": "2027-2028 General Assembly",
+      "bill_id": "2171648",
+      "change_hash": "ebbcb3f3a0ccb213138f24dee368512f",
+      "relevance": 95,
+      "matched": [
+        "\"dual currency\"",
         "\"sweepstakes\""
       ],
       "tier": "primary",
@@ -4328,7 +4352,7 @@
       "url": "https://legiscan.com/MN/bill/HF4188/2025",
       "bill_id": "2133160",
       "change_hash": "6d3ff346b2f0fc04d15f57573a478815",
-      "relevance": 69,
+      "relevance": 68,
       "matched": [
         "\"skill game\""
       ],
@@ -6511,17 +6535,17 @@
       "subject_terms": []
     },
     {
-      "state": "UT",
       "bill_number": "SB0020",
-      "title": "Sales Tax Amendments",
       "description": "Sales Tax Amendments",
-      "status": 0,
-      "status_date": null,
       "last_action": "LFA/ bill sent to agencies for fiscal input for SB0020 in Legislative Fiscal Agency",
       "last_action_date": "2026-12-04",
-      "url": "https://legiscan.com/UT/bill/SB0020/2027",
-      "state_link": "https://le.utah.gov/~2027/bills/static/SB0020.html",
       "session": "2027 General Session",
+      "state": "UT",
+      "state_link": "https://le.utah.gov/~2027/bills/static/SB0020.html",
+      "status": 0,
+      "status_date": null,
+      "title": "Sales Tax Amendments",
+      "url": "https://legiscan.com/UT/bill/SB0020/2027",
       "bill_id": "2166298",
       "change_hash": "8cb18d676464022032aeddb6ac16afd6",
       "relevance": 96,
@@ -6595,19 +6619,19 @@
       "subject_terms": []
     },
     {
-      "bill_number": "SB0085",
-      "description": "Airspace Amendments",
-      "last_action": "LFA/ bill sent to agencies for fiscal input for SB0085 in Legislative Fiscal Agency",
-      "last_action_date": "2026-12-17",
-      "session": "2027 General Session",
       "state": "UT",
-      "state_link": "https://le.utah.gov/~2027/bills/static/SB0085.html",
+      "bill_number": "SB0085",
+      "title": "Airspace Amendments",
+      "description": "Airspace Amendments",
       "status": 0,
       "status_date": null,
-      "title": "Airspace Amendments",
+      "last_action": "LFA/ bill sent to agencies for fiscal input for SB0085 in Legislative Fiscal Agency",
+      "last_action_date": "2026-12-17",
       "url": "https://legiscan.com/UT/bill/SB0085/2027",
+      "state_link": "https://le.utah.gov/~2027/bills/static/SB0085.html",
+      "session": "2027 General Session",
       "bill_id": "2170395",
-      "change_hash": "1a941df7e3581ef9e034e3b323d6bf50",
+      "change_hash": "7a13c1e1e3e2e58148bb5f3f5a4c8e70",
       "relevance": 96,
       "matched": [
         "\"amusement device\""
