@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-24T16:43:33+00:00",
+  "generated_utc": "2026-12-25T16:44:56+00:00",
   "first_run": false,
   "keywords": [
     "\"skill game\"",
@@ -17,64 +17,39 @@
   "min_relevance": 40,
   "detail_cap_hit": false,
   "totals": {
-    "matching": 324,
+    "matching": 325,
     "primary": 88,
-    "secondary": 236,
+    "secondary": 237,
     "new": 1,
-    "new_primary": 1,
-    "changed": 1,
+    "new_primary": 0,
+    "changed": 0,
     "changed_primary": 0,
     "no_longer_matching": 0
   },
   "new": [
     {
-      "state": "NY",
-      "bill_number": "A00150",
-      "title": "Enacts the \"no gambling ads for kids act\" under which certain covered platforms and social media platforms are prohibited from advertising a service permitting gaming-related gambling, predictive market wagering, online sweepstakes gaming, sports-related gambling, and/or traditional online gambling to minors.",
-      "description": "Enacts the \"no gambling ads for kids act\" under which certain covered platforms and social media platforms are prohibited from advertising a service permitting gaming-related gambling, predictive market wagering, online sweepstakes gaming, sports-related gambling, and/or traditional online gambling to minors.",
+      "state": "NH",
+      "bill_number": "SB178",
+      "title": "Relative to charitable gaming oversight and regulations.",
+      "description": "Relative to charitable gaming oversight and regulations.",
       "status": 1,
-      "status_date": "2027-01-06",
-      "last_action": "referred to consumer affairs and protection",
-      "last_action_date": "2027-01-06",
-      "url": "https://legiscan.com/NY/bill/A00150/2027",
-      "state_link": "https://www.nysenate.gov/legislation/bills/2027/A150",
-      "session": "2027-2028 General Assembly",
-      "bill_id": "2171648",
-      "change_hash": "ebbcb3f3a0ccb213138f24dee368512f",
-      "relevance": 95,
+      "status_date": "2026-12-24",
+      "last_action": "To Be Introduced 01/06/2027 and Referred to Ways and Means; Senate Journal 2",
+      "last_action_date": "2026-12-24",
+      "url": "https://legiscan.com/NH/bill/SB178/2027",
+      "state_link": "https://gc.nh.gov/bill_status/legacy/bs2016/bill_status.aspx?lsr=675&sy=2027&sortoption=&txtsessionyear=2027&txtbillnumber=SB178",
+      "session": "2027 Regular Session",
+      "bill_id": "2171730",
+      "change_hash": "f6ba39f5fefdcaa735cea28ecb1ec057",
+      "relevance": 98,
       "matched": [
-        "\"dual currency\"",
         "\"sweepstakes\""
-      ],
-      "tier": "primary",
-      "subject_terms": [
-        "sweepstakes"
-      ]
-    }
-  ],
-  "changed": [
-    {
-      "state": "UT",
-      "bill_number": "SB0085",
-      "title": "Airspace Amendments",
-      "description": "Airspace Amendments",
-      "status": 0,
-      "status_date": null,
-      "last_action": "LFA/ bill sent to agencies for fiscal input for SB0085 in Legislative Fiscal Agency",
-      "last_action_date": "2026-12-17",
-      "url": "https://legiscan.com/UT/bill/SB0085/2027",
-      "state_link": "https://le.utah.gov/~2027/bills/static/SB0085.html",
-      "session": "2027 General Session",
-      "bill_id": "2170395",
-      "change_hash": "7a13c1e1e3e2e58148bb5f3f5a4c8e70",
-      "relevance": 96,
-      "matched": [
-        "\"amusement device\""
       ],
       "tier": "secondary",
       "subject_terms": []
     }
   ],
+  "changed": [],
   "no_longer_matching": [],
   "errors": [],
   "attribution": "LegiScan API by LegiScan LLC, licensed under CC BY 4.0"
