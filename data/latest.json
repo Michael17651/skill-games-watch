@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-30T21:03:44+00:00",
+  "generated_utc": "2026-12-31T17:26:25+00:00",
   "count": 325,
   "bills": [
     {
@@ -3374,7 +3374,7 @@
       "url": "https://legiscan.com/IL/bill/HB5452/2025",
       "bill_id": "2110356",
       "change_hash": "841b4316c6990cdfe425ed2ba19e630c",
-      "relevance": 78,
+      "relevance": 77,
       "matched": [
         "\"video gaming terminal\""
       ],
